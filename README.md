@@ -14,5 +14,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-はじめまして。嶋村碧といいます。  
-C#メインです。
+はじめまして。
